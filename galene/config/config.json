@@ -1,0 +1,20 @@
+{
+  "writableGroups": true,
+  "allowOrigin": ["*"],
+  "users": {
+    "speechsync-admin": {
+      "password": {
+        "type": "plain",
+        "key": "admin-secret"
+      },
+      "permissions": "op"
+    },
+    "speechsync-stt": {
+      "password": {
+        "type": "plain",
+        "key": "stt-service-secret"
+      },
+      "permissions": "present"
+    }
+  }
+}

@@ -1,0 +1,1 @@
+"""SpeechSync AI Backend Package."""

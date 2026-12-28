@@ -1,0 +1,21 @@
+{
+  "description": "SpeechSync AI Default Audio Room",
+  "public": true,
+  "max-clients": 12,
+  "allow-recording": true,
+  "codecs": ["opus"],
+  "users": {
+    "speechsync-admin": {
+      "password": { "type": "plain", "key": "admin-secret" },
+      "permissions": "op"
+    },
+    "speechsync-stt": {
+      "password": { "type": "plain", "key": "stt-service-secret" },
+      "permissions": "present"
+    }
+  },
+  "wildcard-user": {
+    "password": { "type": "wildcard" },
+    "permissions": "present"
+  }
+}
